@@ -22,8 +22,8 @@ NLP detects distress signals and initiates emergency alerts or connects with men
 Pull heart rate, sleep, and stress data from APIs like Fitbit or Apple Health for enhanced insights.
 
 ![Screenshot 2025-06-15 223222](https://github.com/user-attachments/assets/bf6b551d-7aae-4378-a51d-ffd7fe745008)
-![Screenshot 2025-06-15 223249](https://github.com/user-attachments/assets/5fedde82-05b8-44ee-94ff-2bd4005ca087)
-![Screenshot 2025-06-15 222507](https://github.com/user-attachments/assets/1c171d18-87e2-4b79-9207-35dc9a8de1ad)
+<img width="1896" height="882" alt="image" src="https://github.com/user-attachments/assets/9bd690ca-7f46-4494-a133-6eecb21ec28d" />
+<img width="1892" height="866" alt="image" src="https://github.com/user-attachments/assets/98c7d73f-b881-44cd-9053-e667d816457d" />
 ![Screenshot 2025-06-15 222515](https://github.com/user-attachments/assets/d6a4d354-b1de-4a9d-9b32-7b6c8620b579)
 ![Screenshot 2025-06-15 222536](https://github.com/user-attachments/assets/8ac241ae-0902-4e1f-b709-6ad31a0c0493)
 
